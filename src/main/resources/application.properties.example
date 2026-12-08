@@ -1,0 +1,15 @@
+spring.application.name=stamp-backend
+
+server.port=8080
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/stampDB
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+jwt.secret=YOUR_BASE64_ENCODED_SECRET
+jwt.expiration-ms=86400000
